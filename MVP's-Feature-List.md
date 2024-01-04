@@ -16,7 +16,7 @@
 ### Any user can use a search bar to filter posts they wish to see
 
 ## User Page
-### A page where users can view all of their information in one place
+### A page where users can view and update all of their information in one place
 
 ## Saved Posts (bonus)
 ### Users can save posts, view saved posts in a profile sort of page, and delete posts from their saved posts
