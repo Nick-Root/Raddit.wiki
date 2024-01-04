@@ -1,1 +1,2 @@
-![radditschema](https://github.com/Nick-Root/Raddit/assets/135935639/b9878d90-bba1-4d91-9777-4fbdab573613)
+
+![schemaredone](https://github.com/Nick-Root/Raddit/assets/135935639/37b49202-0129-455f-a988-34652f57a582)
