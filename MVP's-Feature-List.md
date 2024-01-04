@@ -5,9 +5,15 @@
 ## Posts
 ### Logged-in users can create, view, edit, and delete posts under their profile or communities
 
-# Bonus Features
 ## Comments
-### Logged-in users can create, view, edit, and delete comments under whichever posts they choose
+### Logged-in users can create, view and delete comments under whichever posts they choose
 
 ## Upvotes
 ### Logged-in users can upvote or downvote whatever posts they choose
+
+# Bonus Features
+## Search functionality
+### Any user can use a search bar to filter posts they wish to see
+
+## Saved Posts
+### Users can save posts, view saved posts in a profile sort of page, and delete posts from their saved posts
